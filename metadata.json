@@ -1,0 +1,6 @@
+{
+  "name": "Gestion des Astreintes et Heures Supplémentaires",
+  "description": "Application complète de gestion, déclaration et validation des astreintes et des heures supplémentaires avec diaporama d'images thématiques et rapports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
